@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "buyslist",
+    "name": "Loris Buy List",
     "slug": "buyslist",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -30,7 +30,14 @@
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router"
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Autorise l'app à utiliser la caméra pour scanner tes cartes."
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true

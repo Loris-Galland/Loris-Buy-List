@@ -31,10 +31,23 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
+.env.*
 .env*.local
 
 # typescript
 *.tsbuildinfo
+
+# Claude Code
+CLAUDE.md
+.claudeignore
+.claude/
+
+# Supabase CLI temp files (contain project ref, org ID, pooler URL — do not expose)
+supabase/.temp/
+
+# IDE
+.vscode/
 
 # generated native folders
 /ios

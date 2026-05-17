@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8081:8081"
+    volumes:
+      - .:/app
+      # Isolate container node_modules from the host — avoids platform mismatch
+      # (e.g. native bindings compiled for Linux inside the container)
+      - /app/node_modules
+    env_file:
+      - .env
+    stdin_open: true
+    tty: true
